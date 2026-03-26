@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta
+    name="description"
+    content="Learn about Fixo, a calm and user-friendly task website built around soft colors, dark mode, and simple daily organization."
+  >
+  <title>Fixo | About</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Arabic:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-page="about">
+  <div class="page-shell">
+    <header class="site-header">
+      <a class="brand" href="index.html" aria-label="Fixo home">
+        <span class="brand-mark">F</span>
+        <span class="brand-text">Fixo</span>
+      </a>
+
+      <div class="header-actions">
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="index.html" data-i18n="nav.home">Home</a>
+          <a href="tasks.html" data-i18n="nav.tasks">Tasks</a>
+          <a href="about.html" data-i18n="nav.about">About</a>
+        </nav>
+
+        <button class="theme-toggle" id="theme-toggle" type="button">Dark mode</button>
+
+        <label class="language-switcher">
+          <span class="sr-only" data-i18n="language.label">Select language</span>
+          <select class="language-select" aria-label="Select language">
+            <option value="en">English</option>
+            <option value="ar">العربية</option>
+            <option value="fr">Français</option>
+          </select>
+        </label>
+      </div>
+    </header>
+
+    <main>
+      <section class="page-intro reveal">
+        <p class="eyebrow" data-i18n="about.eyebrow">About Fixo</p>
+        <h1 class="page-title" data-i18n="about.title">A simple website built to make daily organization feel lighter.</h1>
+        <p class="intro-copy" data-i18n="about.lead">
+          Fixo is designed for people who want a clean place to manage tasks without confusion, pressure, or language barriers.
+        </p>
+      </section>
+
+      <section class="about-grid reveal">
+        <article class="info-card">
+          <p class="eyebrow">01</p>
+          <h3 data-i18n="about.card1Title">Simple by design</h3>
+          <p data-i18n="about.card1Body">
+            The layout removes distractions so users can focus on what they need to do next.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <p class="eyebrow">02</p>
+          <h3 data-i18n="about.card2Title">Accessible experience</h3>
+          <p data-i18n="about.card2Body">
+            Soft colors, readable spacing, and clear actions help the website feel comfortable to use.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <p class="eyebrow">03</p>
+          <h3 data-i18n="about.card3Title">Multilingual support</h3>
+          <p data-i18n="about.card3Body">
+            English, Arabic, and French are available so more users can interact with the site naturally.
+          </p>
+        </article>
+
+        <article class="info-card">
+          <p class="eyebrow">04</p>
+          <h3 data-i18n="about.card4Title">Built for daily use</h3>
+          <p data-i18n="about.card4Body">
+            Fixo supports small repeated actions that lead to stronger routines and better results over time.
+          </p>
+        </article>
+      </section>
+
+      <section class="cta-band reveal">
+        <div>
+          <p class="eyebrow">Fixo</p>
+          <h2 data-i18n="about.ctaTitle">Ready to organize the day with more comfort?</h2>
+        </div>
+        <a class="button button-primary" href="tasks.html" data-i18n="about.ctaButton">Go to task board</a>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div>
+        <p class="eyebrow">Fixo</p>
+        <h2 data-i18n="footer.title">Small steps can shape a better day.</h2>
+      </div>
+      <a class="button button-secondary" href="index.html" data-i18n="nav.home">Home</a>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
